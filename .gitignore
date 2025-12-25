@@ -1,0 +1,36 @@
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# --- Conda / Virtual Environments ---
+# Don't push your environment to GitHub
+env/
+.venv/
+.conda/
+
+# --- Jupyter ---
+.ipynb_checkpoints
+
+# --- VS Code ---
+.vscode/
+
+# --- OS generated files ---
+.DS_Store
+Thumbs.db
+
+# --- Logs ---
+*.log
+
+# --- Environment variables (very important!) ---
+.env
+.env.local
+*.env
+
+# --- Cache ---
+cache/
+*.cache/
